@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HANGMAN GAME</h1>
+        <p>Use the alphabet below to guess the word, or click hint to get a clue.</p>
+        <div id="alphabet-buttons" class="alphabet-buttons"></div>
+        <div class="game-info">
+            <p>The Chosen Category Is <span id="category-display"></span></p>
+            <p id="word-display" class="word-display"></p>
+            <p>You have <span id="lives-display">10</span> lives</p>
+        </div>
+        <button id="hint-button">Hint</button>
+        <div id="message" class="message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
